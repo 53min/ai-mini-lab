@@ -2,7 +2,7 @@
 *.ckpt
 *.safetensors
 data/
-
+commit_push.bat
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
